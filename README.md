@@ -165,10 +165,10 @@ Here are a few of the results I've acquired in my testing (sorted by efficiency,
 | [Minisforum MS-R1 (CIX P1 CD8180)](https://github.com/geerlingguy/top500-benchmark/issues/82) | Arm | 143.03 Gflops | 39W | 3.67 Gflops/W |
 | [Raspberry Pi CM5 (BCM2712)](https://github.com/geerlingguy/top500-benchmark/issues/48) | Arm | 32.152 Gflops | 9.2W | 3.49 Gflops/W |
 | [Radxa Orion O6 (CIX P1 CD8180)](https://github.com/geerlingguy/top500-benchmark/issues/54) | Arm | 124.42 Gflops | 35.7W | 3.49 Gflops/W |
+| [Thelio Astra on macOS (Ampere Altra Max M128-30)](https://github.com/geerlingguy/top500-benchmark/issues/104) | Arm | 1,658.2 Gflops | 482W | 3.44 Gflops/W |
 | [45Drives HL15 (Ampere Altra Q32-17)](https://github.com/geerlingguy/top500-benchmark/issues/25) | Arm | 332.07 Gflops | 100W | 3.32 Gflops/W |
 | [Turing Machines RK1 (RK3588 8-core)](https://github.com/geerlingguy/top500-benchmark/issues/22) | Arm | 59.810 Gflops | 18.1W | 3.30 Gflops/W |
 | [Raspberry Pi 500 (BCM2712)](https://github.com/geerlingguy/top500-benchmark/issues/50) | Arm | 35.586 Gflops | 11W | 3.24 Gflops/W |
-| [Thelio Astra on macOS (Ampere Altra Max M128-30)](https://github.com/geerlingguy/top500-benchmark/issues/104) | Arm | 1,518.0 Gflops | 475W | 3.20 Gflops/W |
 | [Turing Pi 2 (4x RK1)](https://github.com/geerlingguy/top500-benchmark/issues/27) | Arm | 224.60 Gflops | 73W | 3.08 Gflops/W |
 | [Raspberry Pi 5 8 GB (BCM2712)](https://github.com/geerlingguy/top500-benchmark/issues/18) | Arm | 35.169 Gflops | 12.7W | 2.77 Gflops/W |
 | [Raspberry Pi 5 16 GB (BCM2712)](https://github.com/geerlingguy/top500-benchmark/issues/51) | Arm | 37.888 Gflops | 13.8W | 2.75 Gflops/W |
